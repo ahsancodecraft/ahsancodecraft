@@ -129,9 +129,3 @@
 </div>
 
 ---
-
-### 📈 Commit Activity & Coding Habits
-
-<div align="center">
-  <img src="./github-metrics.svg" alt="Commit Activity Graph" />
-</div>
