@@ -130,10 +130,8 @@
 
 ---
 
-### 📈 Commit Activity Graph
+### 📈 Commit Activity & Coding Habits
 
 <div align="center">
-  <a href="https://github.com/ashutosh00710/github-readme-activity-graph">
-    <img src="https://activity-graph.herokuapp.com/graph?username=ahsancodecraft&theme=tokyo-night&area=true&hide_border=true" alt="Commit Activity Graph" />
-  </a>
+  <img src="./github-metrics.svg" alt="Commit Activity Graph" />
 </div>
