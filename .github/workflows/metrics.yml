@@ -1,28 +1,28 @@
-name: GitHub Metrics & Commit Graph
+name: Generate Commit Activity Graph
 on:
   schedule:
     - cron: "0 0 * * *"
   workflow_dispatch:
 
 jobs:
-  github-metrics:
+  build:
     runs-on: ubuntu-latest
     permissions:
       contents: write
     steps:
-      - uses: lowlighter/metrics@latest
+      - uses: actions/checkout@v4
+      - uses: ashutosh00710/github-readme-activity-graph@main
         with:
-          token: ${{ secrets.GITHUB_TOKEN }}
-          user: ahsancodecraft
-          template: classic
-          base: ""
-          config_display: dark
-          plugin_activity: yes
-          plugin_activity_limit: 5
-          plugin_activity_days: 14
-          plugin_activity_filter: all
-          plugin_languages: yes
-          plugin_languages_analysis_timeout: 15
-          plugin_languages_sections: most-used
-          plugin_followup: yes
-          filename: github-metrics.svg
+          USERNAME: ahsancodecraft
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          THEME: tokyo-night
+          AREA: true
+          HIDE_BORDER: true
+          OUTPUT_FILE: github-metrics.svg
+      - name: Commit Graph
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add github-metrics.svg
+          git commit -m "Update commit activity graph" || exit 0
+          git push
