@@ -117,15 +117,6 @@
 
 ---
 
-### 🏆 GitHub Trophies
-
-<div align="center">
-  <a href="https://github.com/ryo-ma/github-profile-trophy">
-    <img src="https://github-trophies.vercel.app/?username=ahsancodecraft&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=6" alt="GitHub Trophies" />
-  </a>
-</div>
----
-
 ### 📊 GitHub Analytics & Contribution Streaks
 
 <div align="center">
@@ -143,6 +134,6 @@
 
 <div align="center">
   <a href="https://github.com/ashutosh00710/github-readme-activity-graph">
-    <img src="https://github-readme-activity-graph.vercel.app/graph?username=ahsancodecraft&bg_color=1a1b27&color=38bdf8&line=70a5fd&point=bf91f3&area=true&hide_border=true" alt="Commit Activity Graph" />
+    <img src="https://activity-graph.herokuapp.com/graph?username=ahsancodecraft&theme=tokyo-night&area=true&hide_border=true" alt="Commit Activity Graph" />
   </a>
 </div>
